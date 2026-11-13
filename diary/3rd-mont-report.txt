@@ -1,0 +1,25 @@
+15-nov-26
+
+report of my 3rd-month-goals
+
+these were my 3rd month goals-
+
+- hdl bits fsm problem section and building circuts
+- linux phase 5
+- vlsi phase  3
+- verilog projects  like i2c and spi and uart in fpga
+
+completion status - 
+
+- hdl bits - done 100% done
+- linux phase 5 - 100% done
+- vlsi phase 3 - 0% done
+- verilog projects like i2c and spi and uart in fpga 30% done
+
+total completion status evaulation - 57.5% done 
+
+pervious month status evaultion - 77.5%
+
+decrement - 20%
+
+i m sorry , i will do better next month 
