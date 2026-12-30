@@ -1,0 +1,35 @@
+29-dec-26
+
+fifth month towadrs my journey. while moveing forward to build my foundation in rtl and verification.
+
+past few weeks been very knowldgble to me, i got know many things and learnt many things , i came to knew that i was js a frog in well , if i have to be better then i have to work harder , so i have decided to grind myself to work harder and more harder .
+
+this is the 2026 end and begining of new year 2027 and so i have decided to work more hard in 2027 . 
+
+i have decided to prepare for gate while simountasly building my skills.  
+
+these are the goals i will complete in this month:-
+
+- verilog projects:-
+	arbiter
+	fifo (synchonus and asynchronus)
+	mux tree ( 8:1 , 16:1 , 32:1)
+	demux tree
+	crossbar switch
+	wallace tree multiplier
+	comparter tree
+	uart
+	spi master
+	i2c master 
+	pwm generator
+	timer
+	interupt controller
+
+-system verilog:- basics
+
+-vlsi:- phase 1 and 2
+
+-gate:-
+	digital electronics
+	aptitude - 20%
+

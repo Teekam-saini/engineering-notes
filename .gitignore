@@ -1,0 +1,5 @@
+gate/*
+!gate/roadmap-gate.txt
+!gate/resources/
+gate/resources/*
+!gate/resources/resources.txt

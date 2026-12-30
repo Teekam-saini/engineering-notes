@@ -65,6 +65,7 @@ s        -   Delete character under cursor, then switch to insert mode
 dm       -   Delete in direction of movement m. For m, you can also use w, b, or any other variation
 dd       -   Delete entire current line
 D        -   Delete until end of line
+rename   -   :%s/old/new/g - g for globaly
 
 YANK & PUT
 

@@ -1,0 +1,236 @@
+ i have 12 months to prepare for gate exam:-
+
+ 10 months to complete sylbaus and pyqs and 2 months for revisions and mocks and test series:-
+
+this is my startagy which i will follow :-
+
+this is the sequence of my subjects and the time i will give them :
+
+i cn study for 3h to 4h per day so 21 to 22 h a week .and after july i will fully commit to gate and will study 6h per day .  
+
+1. digital electronincs and aptitude in parllel. (1-month jan)
+2. engineering mathematics and aptitude. (2-month feb and march) also revision digital electronincs parllely in march with pyqs.
+3. network theory and signals and systemm. (2-month april and may). will revision EM pyqs parllely.
+4. control systems and aptitude revision pyq in parllel. (1-month june).
+5. analog and edc and network theory pyq revision in parllely. (2-month july and august).
+6. communication and emw and revisoin of signals and system and analog and edc pyqs .(3-month sept and oct and nov).
+7. mocks and test series in december and january and revisions.
+
+how i will study?
+
+1. see topic (study it from book or do i know it? or i dont?)
+
+a. i know abt it :- directly start making notes with book or ai .
+b. i get stuck or dont know abt it:- watch video and then make notes with ai or yt or book.
+
+2. after topic include example of it.
+
+3. do pyqs after finishing the topic. (use ai to for past pyqs of selected selected topics).
+
+4. after completing subject make 2 things:-
+
+a. log book ( topics i got stuck in and find hard to solve or need constant revision).
+b. a formula sheet of A-3.
+
+5. do pyqs from online site on that subject.
+
+6. repet it. 
+
+
+in parllely i will do vlsi fundamentels for myself 1 h everyday for 12 months. this is the sylbaus.
+
+Phase 1: Digital and Semiconductor Fundamentals
+
+    Digital abstraction.
+
+    CMOS fundamentals.
+
+    Boolean logic.
+
+    Combinational circuits.
+
+    Sequential logic.
+
+    Timing.
+
+    Metastability.
+
+    Synchronisation.
+
+    Counters.
+
+    FSMs.
+
+Phase 2: Semiconductor Device and Circuit Fundamentals
+
+    MOSFET operation.
+
+    CMOS inverter.
+
+    Transistor sizing.
+
+    Leakage.
+
+    Analog circuits.
+
+    Clock circuits.
+
+    Regulators.
+
+    ADC/DAC fundamentals.
+
+Phase 3: Computer Architecture
+
+    Processor fundamentals.
+
+    RISC-V.
+
+    Datapaths.
+
+    Pipelining.
+
+    Hazards.
+
+    Caches.
+
+    Memory hierarchy.
+
+    Interrupts.
+
+    DMA.
+
+    SoC architecture.
+
+Phase 4: Electrical Behaviour and Signal Integrity
+
+    Voltage and current.
+
+    Timing.
+
+    Noise.
+
+    Jitter.
+
+    Signal integrity.
+
+    Loading.
+
+    Clock behaviour.
+
+    Power distribution.
+
+    Electrical operating limits.
+
+Phase 5: Silicon Validation Fundamentals
+
+    Pre-silicon and post-silicon validation.
+
+    First silicon bring-up.
+
+    Board bring-up concepts.
+
+    Power and clock validation.
+
+    Reset validation.
+
+    Boot validation.
+
+    Functional validation.
+
+    Interface validation.
+
+    Hardware/software interaction.
+
+Phase 6: Validation Methodology
+
+    Specifications.
+
+    Validation plans.
+
+    Test coverage.
+
+    Boundary conditions.
+
+    Corner cases.
+
+    Failure reproduction.
+
+    Root-cause analysis.
+
+    Debug methodology.
+
+    Bug reports.
+
+    Silicon errata.
+
+Phase 7: Characterisation and Reliability
+
+    Voltage and frequency characterisation.
+
+    Temperature effects.
+
+    Power characterisation.
+
+    Timing margins.
+
+    Process variation.
+
+    Reliability.
+
+    Failure mechanisms.
+
+    Operating limits.
+
+Phase 8: DFT and Manufacturing Test
+
+    Scan.
+
+    JTAG.
+
+    ATPG.
+
+    MBIST.
+
+    LBIST.
+
+    ATE.
+
+    Fault coverage.
+
+    Yield.
+
+    Wafer sort and final test.
+
+Phase 9: Advanced Silicon Validation
+
+    High-speed interface validation.
+
+    Memory validation.
+
+    Processor validation.
+
+    Power-management validation.
+
+    Clock and reset validation.
+
+    Multicore validation.
+
+    Complex SoC validation.
+
+Phase 10: Industry Case Studies and Interview Preparation
+
+    Real silicon failure investigations.
+
+    Processor and SoC validation scenarios.
+
+    Characterisation scenarios.
+
+    Technical interview reasoning.
+
+    Validation methodology questions.
+
+    Career preparation.
+
+
+
+
